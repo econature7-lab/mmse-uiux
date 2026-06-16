@@ -1,0 +1,177 @@
+/* 마음봄날 — 봄날 테마 스타일 */
+:root {
+  --primary: #E8715A;
+  --primary-light: #FF9A8B;
+  --primary-dark: #C45A45;
+  --sakura: #FFB7C5;
+  --green: #6DBE8A;
+  --green-light: #8ED4A4;
+  --peach: #FFAB76;
+  --yellow: #FFCC70;
+  --lavender: #C4B5E8;
+  --bg: #FFF8F2;
+  --surface: #FFFFFF;
+  --text: #3D2B1F;
+  --text-light: #8B6F60;
+  --border: #FFE4D6;
+  --shadow: 0 4px 20px rgba(232, 113, 90, 0.12);
+  --radius: 22px;
+  --font-xl: 32px;
+  --font-lg: 26px;
+  --font-md: 22px;
+  --font-sm: 18px;
+  --font-xs: 15px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Noto Sans KR', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: var(--font-sm);
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.screen {
+  min-height: 100vh;
+  padding: 20px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  font-size: var(--font-md);
+  font-weight: 700;
+  padding: 18px 32px;
+  border-radius: 18px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(232, 113, 90, 0.38);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--primary);
+  font-size: var(--font-md);
+  font-weight: 700;
+  padding: 18px 32px;
+  border-radius: 18px;
+  width: 100%;
+  border: 3px solid var(--primary);
+}
+
+.title-large {
+  font-size: var(--font-xl);
+  font-weight: 900;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.title-medium {
+  font-size: var(--font-lg);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.progress-bar {
+  background: #FFE4D6;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.game-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: white;
+  color: var(--primary);
+  font-size: 22px;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  flex-shrink: 0;
+}
+
+.score-badge {
+  background: linear-gradient(135deg, #FFCC70, #FFB347);
+  color: #6B4A10;
+  font-weight: 900;
+  font-size: var(--font-xs);
+  padding: 8px 16px;
+  border-radius: 20px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+
+@keyframes bloom {
+  0% { transform: scale(0) rotate(-20deg); opacity: 0; }
+  60% { transform: scale(1.1) rotate(5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.animate-in { animation: fadeIn 0.4s ease; }
+.animate-pop { animation: pop 0.35s ease; }
+.animate-shake { animation: shake 0.4s ease; }
+.animate-float { animation: float 3s ease-in-out infinite; }
+.animate-bloom { animation: bloom 0.5s ease; }

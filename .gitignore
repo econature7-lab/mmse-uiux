@@ -1,0 +1,25 @@
+# Local Netlify folder
+.netlify
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Editor
+.DS_Store
+.vscode/*
+.idea
+
+# Playwright 임시파일
+.playwright-mcp/
+*.png
